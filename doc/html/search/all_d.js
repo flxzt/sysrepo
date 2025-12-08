@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['path_0',['sysrepo-plugind Plugins Path',['../bins.html#autotoc_md1',1,'']]],
+  ['path_20and_20xpath_1',['Path and XPath',['../index.html#autotoc_md13',1,'']]],
+  ['period_2',['period',['../subscribed__notifications_8h.html#aa0acfa46d86f7610b2c73dbb28f64701',1,'srsn_state_sub_t.__unnamed0__.yp_periodic']]],
+  ['perm_3',['perm',['../sysrepo__types_8h.html#aca1a3d537a954e9cc974b243435b711c',1,'sr_install_mod_t']]],
+  ['plugin_4',['Plugin',['../srpd_example.html#autotoc_md17',1,'Oven Plugin'],['../bins.html#autotoc_md0',1,'sysrepo-plugind Plugin']]],
+  ['plugin_5',['plugin',['../sr_plugins.html#sr_ds_plg_mongo',1,'MONGO DS plugin'],['../sr_plugins.html#sr_ds_plg_redis',1,'REDIS DS plugin']]],
+  ['plugin_20api_6',['Plugin API',['../group__dsplg__api.html',1,'Datastore Plugin API'],['../group__ntfplg__api.html',1,'Notification Plugin API'],['../group__srpd__plugin__api.html',1,'sysrepo-plugind Plugin API']]],
+  ['plugin_20example_7',['sysrepo-plugind Plugin Example',['../srpd_example.html',1,'dev_guide']]],
+  ['plugin_5fname_8',['plugin_name',['../sysrepo__types_8h.html#add1f9deb257f9eecdf7e7dc0772bdf65',1,'sr_module_ds_t']]],
+  ['plugind_20plugin_9',['sysrepo-plugind Plugin',['../bins.html#autotoc_md0',1,'']]],
+  ['plugind_20plugin_20api_10',['sysrepo-plugind Plugin API',['../group__srpd__plugin__api.html',1,'']]],
+  ['plugind_20plugin_20example_11',['sysrepo-plugind Plugin Example',['../srpd_example.html',1,'dev_guide']]],
+  ['plugind_20plugins_20path_12',['sysrepo-plugind Plugins Path',['../bins.html#autotoc_md1',1,'']]],
+  ['plugins_13',['sysrepo Plugins',['../sr_plugins.html',1,'dev_guide']]],
+  ['plugins_20path_14',['sysrepo-plugind Plugins Path',['../bins.html#autotoc_md1',1,'']]],
+  ['plugins_5fdatastore_2eh_15',['plugins_datastore.h',['../plugins__datastore_8h.html',1,'']]],
+  ['plugins_5fnotification_2eh_16',['plugins_notification.h',['../plugins__notification_8h.html',1,'']]],
+  ['principles_17',['General Principles',['../index.html#autotoc_md4',1,'']]],
+  ['processing_20utilities_18',['XPath Processing Utilities',['../group__utils__xpath.html',1,'']]],
+  ['push_20oper_20data_19',['Advanced Push Oper Data',['../push_oper_data.html#autotoc_md15',1,'']]],
+  ['push_20operational_20data_20',['Push Operational Data',['../push_oper_data.html',1,'dev_guide']]],
+  ['push_5foper_5fdata_2edox_21',['push_oper_data.dox',['../push__oper__data_8dox.html',1,'']]]
+];
